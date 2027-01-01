@@ -1,5 +1,54 @@
 {
   "version": 1,
   "kind": "unverified_review_queue",
-  "pairs": []
+  "pairs": [
+    {
+      "pair_id": "c5f66b949b249221ed12b509",
+      "queued_at": "2027-01-01T21:43:22.688263+00:00",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "published": "2027-01-01T20:52:08+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Guardian",
+          "published": "2027-01-01T20:35:00+00:00",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+        }
+      ]
+    },
+    {
+      "pair_id": "492a9ea2b9d22bc977552c45",
+      "queued_at": "2027-01-01T21:43:22.688263+00:00",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "published": "2027-01-01T20:09:27+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "publisher": "Guardian",
+          "published": "2027-01-01T15:56:35+00:00",
+          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+        }
+      ]
+    },
+    {
+      "pair_id": "ae35e8dddb1b340e60b330b7",
+      "queued_at": "2027-01-01T21:43:22.688263+00:00",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "published": "2027-01-01T17:06:40+00:00",
+          "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
+        },
+        {
+          "publisher": "France 24",
+          "published": "2027-01-01T13:34:34+00:00",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+        }
+      ]
+    }
+  ]
 }
