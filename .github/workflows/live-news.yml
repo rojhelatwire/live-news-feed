@@ -5,13 +5,13 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Check public RSS without API charge, or publish verified news'
+        description: 'Check public RSS, or check for genuine news candidates'
         required: true
         default: check
         type: choice
         options:
           - check
-          - publish
+          - review
 permissions:
   contents: write
 concurrency:
@@ -25,14 +25,13 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - name: Validate publisher and run tests
-        run: python3 -m unittest discover -s scripts -p 'test_live_news.py'
-      - name: Check public RSS (no API key or publication)
+      - name: Validate source and queue checks
+        run: python3 -m unittest discover -s scripts -p 'test_live*.py'
+      - name: Check public RSS (no writes)
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'check'
-        run: python3 scripts/live_news.py --check
-      - name: Monitor and publish verified news
-        if: github.event_name == 'schedule' || inputs.mode == 'publish'
+        run: python3 scripts/live_review_queue.py --check
+      - name: Queue genuine new candidate sources for verification
+        if: github.event_name == 'schedule' || inputs.mode == 'review'
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: python3 scripts/live_news.py
+        run: python3 scripts/live_review_queue.py
