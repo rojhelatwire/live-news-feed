@@ -288,6 +288,17 @@
       "body_en": "Al Jazeera reported Iran's Fars news agency said two bridges in the country's northwest were destroyed in strikes. Fars did not name its source for the information.",
       "source1": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
       "published_at": "2027-01-02T01:43:00Z"
+    },
+    {
+      "id": "2027-01-02-us-moab-iran-axios",
+      "title_ku": "ئەکسیوس: ئەمریکا بۆمبی «دایکی هەموو بۆمبەکان»ی لە ئێران خستووەتە خوارەوە",
+      "body_ku": "بەپێی ئەکسیوس، بەرپرسێکی ئەمریکا گوتوویەتی فڕۆکەیەکی C-130 بۆمبێکی GBU-43ی خستووەتە خوارەوە کە وەک گەورەترین بۆمبی ناوکی نەبوو وەسف دەکرێت. شوێنی هێرشەکان و ئامانجەکە ڕوون نەکراوەتەوە و پێنتاگۆن و فەرماندەیی ناوەندی هیچ ڕاگەیاندنێکیان بڵاو نەکردبووەوە.",
+      "title_fa": "اکسیوس: آمریکا بمب «مادر همه بمب‌ها» را بر ایران انداخت",
+      "body_fa": "به گزارش اکسیوس، یک مقام آمریکایی گفت یک هواپیمای C-130 بمب GBU-43 را که بزرگ‌ترین بمب غیرهسته‌ای توصیف شده است، رها کرده است. مکان حملات و هدف روشن نشده و پنتاگون و فرماندهی مرکزی بیانیه‌ای منتشر نکرده بودند.",
+      "title_en": "US dropped 'Mother of All Bombs' on Iran, Axios reports",
+      "body_en": "Axios reported a US official said a C-130 dropped a GBU-43, described as the largest non-nuclear bomb. The location and target were unclear, and the Pentagon and CENTCOM had issued no statement.",
+      "source1": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
+      "published_at": "2027-01-02T01:44:00Z"
     }
   ]
 }
