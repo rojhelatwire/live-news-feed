@@ -234,17 +234,7 @@
       "source1": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
       "published_at": "2027-01-02T01:24:00Z"    }
     ,
-    {
-      "id": "2027-01-02-iraq-four-areas-attacked",
-      "title_ku": "حەشدی شەعبی: ١٠ کەس کوژران و ١٠ کەس بریندار بوون",
-      "body_ku": "بەپێی الجزیرە، حەشدی شەعبیی عێراق ڕایگەیاند لە هێرشەکان بۆ سەر چەند شوێنێک ١٠ کەس کوژراون و ١٠ کەسی دیکە بریندار بوون. بە گوتەی ئەو هێزە، چوار کەس لە ناوچەی سەوزی بەغدا، سێ کەس لە هێرشێکدا و دوو کەس لە قائیم کوژراون.",
-      "title_fa": "حشد الشعبی: ۱۰ کشته و ۱۰ زخمی در حملات",
-      "body_fa": "به گزارش الجزیره، حشد الشعبی عراق اعلام کرد در حملات به چند مکان ۱۰ نفر کشته و ۱۰ نفر دیگر زخمی شده‌اند. به گفته این نیرو، چهار نفر در منطقه سبز بغداد، سه نفر در یک حمله و دو نفر در القائم کشته شده‌اند.",
-      "title_en": "Iraq PMF says 10 killed and 10 wounded in attacks",
-      "body_en": "Al Jazeera reported Iraq’s Popular Mobilisation Forces said 10 people were killed and 10 others wounded in attacks on several sites. The force said four people were killed in Baghdad’s Green Zone, three in one attack and two in al-Qaim.",
-      "source1": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
-      "published_at": "2027-01-02T06:40:00Z"
-    },
+    {"id": "2027-01-02-iraq-four-areas-attacked", "title_ku": "حەشدی شەعبی: ژمارەی کوژراوانی هێرشەکەی قائیم گەیشتە چوار کەس", "body_ku": "بەپێی الجزیرە، حەشدی شەعبیی عێراق ڕایگەیاند ژمارەی کوژراوانی هێرشەکان بۆ سەر پێگەکانی لە قائیم گەیشتووەتە چوار کەس، بەپێی زانیاریی نوێی لیوای ١٩ کە شوێنەکانی کراونەتە ئامانج. حەشدی شەعبی پێشتر ڕایگەیاندبوو لە هێرشەکان بۆ سەر چەند شوێنێک ١٠ کەس کوژراون و ١٠ کەسی دیکە بریندار بوون.", "title_fa": "حشد الشعبی: شمار کشته‌های حمله القائم به چهار نفر رسید", "body_fa": "به گزارش الجزیره، حشد الشعبی عراق اعلام کرد شمار کشته‌های حملات به مواضعش در القائم به چهار نفر رسیده است، بر اساس اطلاعات به‌روزشده تیپ ۱۹ که مکان‌های آن هدف قرار گرفت. حشد الشعبی پیش‌تر اعلام کرده بود در حملات به چند مکان ۱۰ نفر کشته و ۱۰ نفر دیگر زخمی شده‌اند.", "title_en": "Iraq PMF says death toll in al-Qaim attack rises to four", "body_en": "Al Jazeera reported Iraq's Popular Mobilisation Forces said the death toll from attacks on its positions in al-Qaim had risen to four, according to updated information from its 19th Brigade, whose sites were hit. The PMF had earlier said 10 people were killed and 10 wounded in attacks on several sites.", "source1": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran", "published_at": "2027-01-02T07:40:00Z"},
     {
       "id": "2027-01-02-irgc-fatah-al-mubin",
       "title_ku": "سوپای پاسداران ئۆپەراسیۆنی تۆڵەسەندنەوەی «فەتحولموبین»ی ڕاگەیاند",
