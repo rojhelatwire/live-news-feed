@@ -198,6 +198,30 @@
       "body_en": "Axios, citing three sources briefed on the matter, reported that Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei. The New York Post separately reported that he was among the targets of the renewed attacks. His death or injury had not been officially confirmed at the time of this report.",
       "source1": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
       "source2": "https://nypost.com/2027/01/01/world-news/trump-orders-new-strikes-on-iran-escalating-war-after-10-months-of-fighting/"
+    },
+    {
+      "id": "2027-01-01-trump-confirms-joint-strikes-iran",
+      "title_ku": "ترەمپ هێرشە هاوبەشەکانی ئەمریکا و ئیسرائیل بۆ سەر ئێران پشتڕاست کردەوە",
+      "body_ku": "دۆناڵد ترەمپ ڕایگەیاند ئەمریکا لە هێرشەکاندا مووشەک، فڕۆکە و درۆنی بەکارهێناوە و هۆشداری دا ئەگەر ئێران هێرش بکاتە سەر وزەی ناوچەکە، ژێرخانی ئێران دەکرێتە ئامانج. سوپای ئیسرائیل بەپێی ڕاپۆرتی AP گوتوویەتی هێرشەکان فەرماندە سەربازییەکان، بنکەکانی مووشەک و سیستەمی بەرگریی ئاسمانی لە ناوەڕاست و ڕۆژئاوای ئێرانیان کردووەتە ئامانج. ئاستی زیان و قوربانییەکان هێشتا پشتڕاست نەکراوەتەوە.",
+      "title_fa": "ترامپ حملات مشترک آمریکا و اسرائیل به ایران را تأیید کرد",
+      "body_fa": "دونالد ترامپ اعلام کرد آمریکا در این حملات از موشک، هواپیما و پهپاد استفاده کرده و هشدار داد اگر ایران به تأسیسات انرژی منطقه حمله کند، زیرساخت‌های ایران هدف قرار می‌گیرند. به گزارش آسوشیتدپرس، ارتش اسرائیل گفته است حملات، فرماندهان نظامی، پایگاه‌های موشکی و سامانه‌های پدافند هوایی در مرکز و غرب ایران را هدف گرفته‌اند. میزان خسارت و تلفات هنوز تأیید نشده است.",
+      "title_en": "Trump confirms joint US-Israeli strikes on Iran",
+      "body_en": "Donald Trump said the United States used missiles, aircraft and drones in the attacks and warned that Iran's infrastructure would be targeted if Tehran struck regional energy facilities. According to AP, Israel's military said the strikes targeted military commanders, missile sites and air defences in central and western Iran. The extent of damage and any casualties has not been confirmed.",
+      "source1": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
+      "source2": "https://abcotvs.net/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+      "published_at": "2027-01-01T23:26:24Z"
+    },
+    {
+      "id": "2027-01-01-iran-missiles-toward-israel",
+      "title_ku": "ئێران مووشەکی بەرەو ئیسرائیل هەڵدا؛ ئاژیرەکان لە قودس لێدران",
+      "body_ku": "بەپێی AP، دوای ئەوەی ئێران ڕایگەیاند مووشەکی هەڵداوە، ئاژیرەکانی هۆشداری لە قودس لێدران. سوپای ئیسرائیل گوتوویەتی مووشەکەکانی لە ئێرانەوە دەستنیشان کردووە و سیستەمەکانی بەرگری بۆ ڕێگریکردن لێیان کار دەکەن، بەپێی ڕاپۆرتی WSJ. هێشتا دیار نییە مووشەکەکان گەیشتوونەتە ئامانج یان زیانیان هەبووە.",
+      "title_fa": "ایران به سوی اسرائیل موشک شلیک کرد؛ آژیرها در اورشلیم به صدا درآمدند",
+      "body_fa": "به گزارش آسوشیتدپرس، پس از اعلام ایران مبنی بر شلیک موشک، آژیرهای هشدار در اورشلیم به صدا درآمدند. به گزارش وال‌استریت ژورنال، ارتش اسرائیل گفته است موشک‌های شلیک‌شده از ایران را شناسایی کرده و سامانه‌های دفاعی برای رهگیری آن‌ها فعال‌اند. هنوز مشخص نیست موشک‌ها به هدف رسیده یا خسارتی وارد کرده‌اند.",
+      "title_en": "Iran fires missiles toward Israel; sirens sound in Jerusalem",
+      "body_en": "AP reported that warning sirens sounded in Jerusalem after Iran said it had launched missiles. According to the Wall Street Journal, Israel's military said it had identified missiles launched from Iran and that defensive systems were operating to intercept them. It was not yet clear whether any missile reached its target or caused damage.",
+      "source1": "https://www.2822news.com/news/iranian-state-media-reports-explosions-in-tehran-other-cities-amid-us-iran-tensions/",
+      "source2": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-detects-missile-launch-from-iran-KWbuis4eFnBM8UJ0d",
+      "published_at": "2027-01-01T23:34:14Z"
     }
   ]
 }
