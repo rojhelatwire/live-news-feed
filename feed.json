@@ -355,17 +355,7 @@
       "source1": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
       "published_at": "2027-01-02T01:50:00Z"
     },
-    {
-      "id": "2027-01-02-pickaxe-mountain-attacked-n12",
-      "title_ku": "کەناڵی ١٢: شوێنی ئەتۆمیی پیکاکس ماونتن هێرشی کراوەتە سەر",
-      "body_ku": "بەپێی کەناڵی ١٢، سەرچاوەیەکی دیپلۆماسی گوتوویەتی شوێنی ئەتۆمیی پیکاکس ماونتن لە ئێران هێرشەکانی بۆ کراوە. شوێنەکە وەک جێگرەوەی فۆردۆ وەسف کراوە و شوێنێکی ژێرزەوییە کە ئەمریکا بە بۆمبی ئاسایی ناتوانێت بگاتە ناوی.",
-      "title_fa": "کانال ۱۲: سایت هسته‌ای پیک‌اکس ماونتن هدف حمله قرار گرفت",
-      "body_fa": "به گزارش کانال ۱۲، یک منبع دیپلماتیک گفت سایت هسته‌ای پیک‌اکس ماونتن در ایران هدف حملات قرار گرفته است. این سایت جایگزین فردو توصیف شده و تأسیساتی زیرزمینی است که آمریکا با بمب‌های معمولی به آن نمی‌رسد.",
-      "title_en": "Pickaxe Mountain nuclear site attacked, Channel 12 reports",
-      "body_en": "Channel 12 reported a diplomatic source said Iran's Pickaxe Mountain nuclear site was attacked. The underground site, described as a replacement for Fordow, cannot be reached by US conventional bombs, the report said.",
-      "source1": "https://www.mako.co.il/news-channel12",
-      "published_at": "2027-01-02T01:51:00Z"
-    },
+    {"id": "2027-01-02-pickaxe-mountain-attacked-n12", "title_ku": "کەناڵی ١٢: ترامپ دەڵێت پیکاکس ماونتین هێشتا نەبووەتە ئامانجی هێرشەکان", "body_ku": "ڕاپۆرتەکانی پێشوو باسیان لە هێرشکردنە سەر پیکاکس ماونتین دەکرد، بەڵام بەپێی کەناڵی ١٢ دۆناڵد ترامپ گوتوویەتی ئەمریکا هێشتا هێرشەکانی ئاراستەی ئەو شوێنە نەکردووە. بەپێی هەمان سەرچاوە، پیکاکس ماونتین لە لیستی ئامانجەکاندایە.", "title_fa": "کانال ۱۲: ترامپ گفت پیکاکس ماونتین هنوز هدف حملات قرار نگرفته است", "body_fa": "گزارشهای پیشین از حمله به پیکاکس ماونتین خبر میدادند، اما به گزارش کانال ۱۲ دونالد ترامپ گفت آمریکا هنوز حملات را متوجه این مکان نکرده است. بر اساس همین منبع، پیکاکس ماونتین در فهرست اهداف قرار دارد.", "title_en": "Channel 12: Trump says Pickaxe Mountain has not yet been attacked", "body_en": "Earlier reports spoke of an attack on Pickaxe Mountain, but Channel 12 reported Donald Trump said the United States had not yet directed its attacks at the site. According to the same source, Pickaxe Mountain is on the target list.", "source1": "https://www.mako.co.il/news-channel12", "published_at": "2027-01-02T02:54:00Z"},
     {
       "id": "2027-01-02-operation-covenant-of-truth-n12",
       "title_ku": "کەناڵی ١٢: ناوی ئۆپەراسیۆنەکە «پەیمانی ڕاستی»یە",
